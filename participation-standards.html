@@ -1,24 +1,45 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <title>Participation Standards | SelfDirectConnect</title>
-  <meta name="description" content="Participation guidelines for professionals engaging with SelfDirectConnect.">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <link rel="stylesheet" href="styles.css">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Participation Standards | SelfDirectConnect</title>
+<meta name="description" content="Participation guidelines for professionals engaging with SelfDirectConnect.">
+<style>
+:root{--navy:#0b2747;--green:#0f7b63;--green2:#147b65;--cream:#fbfcfa;--soft:#eef7f2;--text:#18324a;--muted:#5b6a78;--line:#dce8e2;--max:1540px}
+*{box-sizing:border-box}html{scroll-behavior:smooth;overflow-x:hidden}body{margin:0;font-family:Inter,Arial,sans-serif;color:var(--text);background:var(--cream);overflow-x:hidden}a{text-decoration:none;color:inherit}img{display:block;max-width:100%}.sr-only{position:absolute!important;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
+.container{width:min(var(--max),calc(100% - 72px));margin:auto}.skip{position:absolute;left:-9999px}.skip:focus{left:12px;top:12px;background:#fff;padding:10px 14px;z-index:999;border-radius:6px}
+header{background:#fff;border-bottom:1px solid var(--line);position:sticky;top:0;z-index:20}.head{min-height:84px;display:flex;align-items:center;justify-content:space-between;gap:30px;position:relative}.brand{display:flex;align-items:center;gap:12px;min-width:0}.mark{width:48px;height:48px;border-radius:50%;background:var(--soft);display:grid;place-items:center;color:var(--green);font-size:24px;flex:0 0 auto}.brand-name{font-family:Georgia,serif;color:var(--navy);font-size:28px;font-weight:800;line-height:1}.brand-name span{color:var(--green)}.tag{font-size:11px;margin-top:4px;color:#4a6476}nav{display:flex;gap:34px;align-items:center;font-weight:700;font-size:14px}nav a{padding:30px 0 26px;border-bottom:3px solid transparent}nav a:hover,nav a:focus-visible,nav a[aria-current="page"]{color:var(--green);border-bottom-color:var(--green)}.join-top{background:var(--green);color:#fff!important;padding:12px 22px!important;border-radius:8px;border:0!important}.menu{display:none;background:#fff;border:1px solid var(--line);padding:9px 12px;border-radius:8px;font-size:18px;color:var(--navy);cursor:pointer;flex:0 0 auto}
+footer{background:#063c36;color:#e6f1ee;padding:28px 0}.foot{display:flex;justify-content:space-between;gap:25px;align-items:center;flex-wrap:wrap}.footlinks{display:flex;gap:18px;flex-wrap:wrap;font-size:13px}.legal{font-size:12px;color:#c7dbd5;margin-top:17px;padding-top:17px;border-top:1px solid rgba(255,255,255,.18)}
+@media(max-width:1050px){nav{display:none;position:absolute;top:calc(100% + 1px);left:0;right:0;z-index:50;background:#fff;border:1px solid var(--line);border-top:0;border-radius:0 0 14px 14px;box-shadow:0 14px 30px rgba(11,39,71,.14);padding:10px 18px 18px;flex-direction:column;align-items:stretch;gap:0;max-height:calc(100vh - 84px);overflow-y:auto;overflow-x:hidden}nav.open{display:flex}nav a{display:block;width:100%;padding:15px 6px;border-bottom:1px solid var(--line);white-space:normal;overflow-wrap:anywhere}nav a:last-child{border-bottom:0}.join-top{margin-top:10px;text-align:center;padding:14px 18px!important}.menu{display:block}}
+html{scroll-padding-top:100px}
+a:focus-visible,button:focus-visible{outline:3px solid #bb7500;outline-offset:4px}
+footer a:focus-visible{outline-color:#ffcb66}
+footer a:hover,footer a[aria-current="page"]{text-decoration:underline;text-underline-offset:4px}
+
+.policy{max-width:78ch;margin-inline:auto;padding:clamp(34px,6vw,78px) 0;line-height:1.65;overflow-wrap:anywhere}
+.policy h1,.policy h2{font-family:Georgia,serif;color:var(--navy);line-height:1.15}
+.policy h1{font-size:clamp(35px,6vw,60px);margin:0 0 18px}
+.policy h2{font-size:clamp(23px,3vw,32px);margin:24px 0 10px}
+.policy p,.policy ul{margin:0 0 15px}
+.policy ul{padding-inline-start:1.45em}
+.policy li+li{margin-top:5px}
+.policy .small{color:var(--muted);font-size:.875rem}
+.policy .divider{border-top:1px solid var(--line);margin:24px 0}
+.policy .callout{background:var(--soft);border:1px solid var(--line);border-inline-start:4px solid var(--green);border-radius:12px;padding:14px 18px}
+.policy a{color:var(--green);font-weight:700;text-decoration:underline;text-underline-offset:.15em}
+.copyright{margin-bottom:6px}
+@media(max-width:640px){.container{width:calc(100% - 32px)}.brand-name{font-size:21px}.tag{display:none}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+@media(forced-colors:active){.join-top,.menu,.policy .callout{border:2px solid ButtonText!important}}
+</style>
 </head>
 <body>
+<a class="skip" href="#main">Skip to main content</a>
+<header><div class="container head"><a class="brand" href="index.html" aria-label="SelfDirectConnect home"><div class="mark" aria-hidden="true">♥</div><div><div class="brand-name">Self<span>Direct</span>Connect</div><div class="tag">Resources. Connections. More Independence.</div></div></a><nav id="primary-nav" aria-label="Primary navigation"><a href="index.html">Home</a><a href="how-it-works.html">How It Works</a><a href="families.html">Individuals &amp; Families</a><a href="brokers.html">For Brokers</a><a href="resources.html">Resources</a><a href="about.html">About</a><a class="join-top" href="index.html#join">Join Early Access</a></nav><button class="menu" type="button" aria-expanded="false" aria-controls="primary-nav" aria-label="Open navigation">☰</button></div></header>
+<main id="main" tabindex="-1" class="container"><article class="policy">
 
-<div class="container">
-
-  <header>
-    <h1>SelfDirectConnect</h1>
-    <p class="tagline">Structured visibility. Responsible transparency.</p>
-  </header>
-
-  <main>
-
-    <h2>Participation Standards</h2>
+    <h1>Participation Standards</h1>
     <p>
       SelfDirectConnect is being built to strengthen clarity, accountability,
       and coordination within the self direction ecosystem.
@@ -30,14 +51,14 @@
 
     <div class="divider"></div>
 
-    <h3>1. Opt In Participation</h3>
+    <h2>1. Opt In Participation</h2>
     <p>
       No professional profile will be published without explicit consent.
       Participation is voluntary and may be withdrawn at any time,
       subject to active engagement policies.
     </p>
 
-    <h3>2. Verification and Accuracy</h3>
+    <h2>2. Verification and Accuracy</h2>
     <p>
       Participants are responsible for ensuring that all submitted information
       is accurate and current.
@@ -52,13 +73,13 @@
       Misrepresentation may result in profile suspension or removal.
     </p>
 
-    <h3>3. Structured Profile Framework</h3>
+    <h2>3. Structured Profile Framework</h2>
     <p>
       Profiles follow a standardized format to ensure clarity and fairness.
       They are structured professional representations, not endorsements by SelfDirectConnect.
     </p>
 
-    <h3>4. Family Relationship and Payment Compliance</h3>
+    <h2>4. Family Relationship and Payment Compliance</h2>
     <p>
       Some Support Brokers are also parents, guardians, relatives, or household members of people using Self Direction. Those relationships do not automatically prevent a professional from participating on SelfDirectConnect or from serving other eligible clients.
     </p>
@@ -72,7 +93,7 @@
       Attempting to use the platform to circumvent applicable OPWDD payment restrictions may result in profile suspension or removal.
     </p>
 
-    <h3>5. Structured Feedback Framework (Future Phase)</h3>
+    <h2>5. Structured Feedback Framework (Future Phase)</h2>
     <p>
       A structured feedback and rating system is planned for a future phase.
       When implemented, it will:
@@ -88,7 +109,7 @@
       delay, or decline publication of submissions.
     </p>
 
-    <h3>6. Professional Conduct Expectations</h3>
+    <h2>6. Professional Conduct Expectations</h2>
     <p>Participants agree to:</p>
     <ul>
       <li>Maintain respectful communication</li>
@@ -97,7 +118,7 @@
       <li>Follow applicable program requirements and platform participation rules</li>
     </ul>
 
-    <h3>7. Platform Integrity</h3>
+    <h2>7. Platform Integrity</h2>
     <p>
       SelfDirectConnect may update participation standards as the platform evolves.
       The platform reserves the right to suspend participation,
@@ -106,7 +127,7 @@
 
     <div class="divider"></div>
 
-    <h3>Our Vision</h3>
+    <h2>Our Vision</h2>
     <p>
       Self Direction continues to grow. As it grows, structure becomes essential.
     </p>
@@ -116,21 +137,30 @@
       and coordinated ecosystem.
     </p>
 
-  </main>
-
-  <footer class="footer">
-    <div>© <span id="year"></span> SelfDirectConnect</div>
-    <div>
-      <a href="privacy.html">Privacy</a> |
-      <a href="terms.html">Terms</a>
-    </div>
-  </footer>
-
-</div>
-
+  </article></main>
+<footer><div class="container"><div class="foot"><strong>SelfDirectConnect</strong><div class="footlinks" role="navigation" aria-label="Footer navigation"><a href="how-it-works.html">How It Works</a><a href="about.html">About</a><a href="advertisers.html">Partners &amp; Advertisers</a><a href="participation-standards.html" aria-current="page">Participation Standards</a><a href="accessibility.html">Accessibility</a><a href="privacy.html">Privacy</a><a href="terms.html">Terms</a><a href="mailto:selfdirectconnect@outlook.com">Contact</a></div></div><div class="legal"><div class="copyright">© <span id="year"></span> SelfDirectConnect</div>SelfDirectConnect is an independent information and professional connection platform. It is not an OPWDD agency and does not replace official program guidance, professional advice, or individualized service planning.</div></div></footer>
+<script>
+const menu = document.querySelector('.menu');
+const nav = document.querySelector('#primary-nav');
+function setMenu(open, moveFocus) {
+  menu.setAttribute('aria-expanded', String(open));
+  menu.setAttribute('aria-label', open ? 'Close navigation' : 'Open navigation');
+  menu.textContent = open ? '✕' : '☰';
+  nav.classList.toggle('open', open);
+  if (moveFocus) (open ? nav.querySelector('a') : menu).focus();
+}
+menu.addEventListener('click', () => {
+  const open = menu.getAttribute('aria-expanded') !== 'true';
+  setMenu(open, open);
+});
+document.addEventListener('keydown', e => {
+  if (e.key === 'Escape' && menu.getAttribute('aria-expanded') === 'true') setMenu(false, true);
+});
+window.matchMedia('(max-width: 1050px)').addEventListener('change', () => setMenu(false, false));
+</script>
 <script>
   document.getElementById("year").textContent = new Date().getFullYear();
 </script>
-
 </body>
 </html>
+
